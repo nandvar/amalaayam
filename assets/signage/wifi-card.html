@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wi-Fi Card — Amalaayam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Noto+Sans+Devanagari:wght@600&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 150mm 100mm; margin: 0; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #fff; -webkit-font-smoothing: antialiased; }
+        .card {
+            width: 150mm;
+            height: 100mm;
+            margin: 0 auto;
+            padding: 24px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            border: 1px solid #e8e8e8;
+        }
+        .brand {
+            position: absolute;
+            top: 16px;
+            left: 24px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .brand-mark { font-family: 'Noto Sans Devanagari', serif; font-size: 18px; font-weight: 600; color: #2a2a2a; }
+        .brand-div { width: 1px; height: 16px; background: #e8e8e8; }
+        .brand-eng { font-size: 7px; font-weight: 300; color: #999; letter-spacing: 2px; text-transform: uppercase; }
+        .wifi-icon {
+            text-align: center;
+            margin-bottom: 12px;
+            margin-top: 16px;
+        }
+        .wifi-icon svg { width: 32px; height: 32px; }
+        .field { text-align: center; margin-bottom: 12px; }
+        .field-label { font-size: 8px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #999; margin-bottom: 4px; }
+        .field-value { font-size: 22px; font-weight: 300; color: #2a2a2a; letter-spacing: 1px; }
+        .divider { height: 1px; background: #f0f0f0; margin: 4px 40px; }
+        @media print { body { background: #fff; } .card { border: none; } }
+        @media screen { body { background: #f0f0f0; padding: 24px; display: flex; align-items: center; justify-content: center; min-height: 100vh; } .card { box-shadow: 0 1px 6px rgba(0,0,0,0.08); } }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="brand">
+            <span class="brand-mark">अ</span>
+            <div class="brand-div"></div>
+            <span class="brand-eng">Amalaayam</span>
+        </div>
+
+        <div class="wifi-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#2a2a2a" stroke-width="1.5">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/>
+            </svg>
+        </div>
+
+        <div class="field">
+            <div class="field-label">Network</div>
+            <div class="field-value">[NETWORK NAME]</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="field">
+            <div class="field-label">Password</div>
+            <div class="field-value">[PASSWORD]</div>
+        </div>
+    </div>
+</body>
+</html>

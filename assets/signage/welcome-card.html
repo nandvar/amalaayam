@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome — Amalaayam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        @page { size: A4; margin: 0; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #4a4a4a;
+            background: #fff;
+            -webkit-font-smoothing: antialiased;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 48px 56px;
+            position: relative;
+        }
+        .brand {
+            text-align: center;
+            margin-bottom: 36px;
+        }
+        .brand-mark {
+            font-family: 'Noto Sans Devanagari', serif;
+            font-size: 56px;
+            font-weight: 600;
+            color: #2a2a2a;
+            line-height: 1;
+        }
+        .brand-name {
+            font-family: 'Noto Sans Devanagari', serif;
+            font-size: 28px;
+            font-weight: 300;
+            color: #2a2a2a;
+            margin-top: 4px;
+        }
+        .brand-tagline {
+            font-size: 11px;
+            font-weight: 300;
+            color: #999;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-top: 8px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 300;
+            color: #2a2a2a;
+            margin-bottom: 12px;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 14px;
+            font-weight: 300;
+            color: #888;
+            margin-bottom: 36px;
+            line-height: 1.7;
+            max-width: 420px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            margin-bottom: 40px;
+        }
+        .info-card {
+            border: 1px solid #e8e8e8;
+            padding: 24px;
+        }
+        .info-card.full {
+            grid-column: 1 / -1;
+        }
+        .info-label {
+            font-size: 9px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 8px;
+        }
+        .info-value {
+            font-size: 20px;
+            font-weight: 300;
+            color: #2a2a2a;
+        }
+        .info-value.small {
+            font-size: 14px;
+        }
+        .info-note {
+            font-size: 11px;
+            color: #999;
+            font-weight: 300;
+            margin-top: 4px;
+        }
+        .divider {
+            height: 1px;
+            background: #e8e8e8;
+            margin: 28px 0;
+        }
+        .contacts h3 {
+            font-size: 9px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 16px;
+        }
+        .contact-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 13px;
+        }
+        .contact-row span:first-child {
+            font-weight: 400;
+            color: #2a2a2a;
+        }
+        .contact-row span:last-child {
+            font-weight: 300;
+            color: #666;
+        }
+        .footer-msg {
+            text-align: center;
+            margin-top: 36px;
+            font-size: 13px;
+            font-weight: 300;
+            color: #999;
+            line-height: 1.8;
+        }
+        .footer-msg em {
+            font-style: normal;
+            font-family: 'Noto Sans Devanagari', serif;
+            font-weight: 600;
+            color: #2a2a2a;
+        }
+        @media print { body { background: #fff; } .page { margin: 0; } }
+        @media screen { body { background: #f0f0f0; padding: 24px; } .page { box-shadow: 0 1px 6px rgba(0,0,0,0.08); } }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="brand">
+            <div class="brand-mark">अ</div>
+            <div class="brand-name">अमलायम्</div>
+            <div class="brand-tagline">Pure Abode</div>
+        </div>
+
+        <h1>Welcome Home</h1>
+        <p class="subtitle">We're delighted to have you. Here's everything you need to settle in.</p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="info-label">Wi-Fi Network</div>
+                <div class="info-value">[NETWORK NAME]</div>
+            </div>
+            <div class="info-card">
+                <div class="info-label">Wi-Fi Password</div>
+                <div class="info-value">[PASSWORD]</div>
+            </div>
+            <div class="info-card">
+                <div class="info-label">Check-in</div>
+                <div class="info-value">2:00 PM</div>
+                <div class="info-note">Early check-in on request</div>
+            </div>
+            <div class="info-card">
+                <div class="info-label">Check-out</div>
+                <div class="info-value">11:00 AM</div>
+                <div class="info-note">Late check-out on request</div>
+            </div>
+            <div class="info-card full">
+                <div class="info-label">Address</div>
+                <div class="info-value small">B-3, Cloud Nine Cottages, Jail Road, Dhumaspur, Badshahpur, Gurgaon 122101</div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="contacts">
+            <h3>Key Contacts</h3>
+            <div class="contact-row">
+                <span>Property Manager</span>
+                <span>[NAME] &mdash; [PHONE]</span>
+            </div>
+            <div class="contact-row">
+                <span>Owner</span>
+                <span>[NAME] &mdash; [PHONE]</span>
+            </div>
+            <div class="contact-row">
+                <span>Caretaker / On-site</span>
+                <span>[NAME] &mdash; [PHONE]</span>
+            </div>
+            <div class="contact-row">
+                <span>Police (Badshahpur)</span>
+                <span>0124-2303100</span>
+            </div>
+            <div class="contact-row">
+                <span>Ambulance</span>
+                <span>108</span>
+            </div>
+            <div class="contact-row">
+                <span>Fire</span>
+                <span>101</span>
+            </div>
+        </div>
+
+        <p class="footer-msg">
+            Thank you for choosing <em>अमलायम्</em>.<br>
+            We hope your stay is restful and memorable.
+        </p>
+    </div>
+</body>
+</html>

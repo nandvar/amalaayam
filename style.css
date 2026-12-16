@@ -406,6 +406,33 @@ img {
     color: var(--text-light);
 }
 
+/* === Good to Know === */
+.policies-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 56px;
+    margin-top: 40px;
+}
+
+.policy {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--light-grey);
+}
+
+.policy h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+
+.policy p {
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
 /* === Amenities === */
 .amenities-grid {
     display: grid;
@@ -663,6 +690,11 @@ img {
     .amenities-grid {
         grid-template-columns: 1fr;
         gap: 32px;
+    }
+
+    .policies-grid {
+        grid-template-columns: 1fr;
+        margin-top: 24px;
     }
 
     .gallery-placeholder {

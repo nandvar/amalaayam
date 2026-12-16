@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Check-out Checklist — Amalaayam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        @page { size: A4; margin: 0; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: #4a4a4a; background: #fff; -webkit-font-smoothing: antialiased; }
+        .page { width: 210mm; min-height: 297mm; margin: 0 auto; padding: 40px 56px; position: relative; }
+        .header { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; }
+        .header-mark { font-family: 'Noto Sans Devanagari', serif; font-size: 36px; font-weight: 600; color: #2a2a2a; line-height: 1; }
+        .header-div { width: 1px; height: 32px; background: #e8e8e8; }
+        .header-text { display: flex; flex-direction: column; gap: 1px; }
+        .header-deva { font-family: 'Noto Sans Devanagari', serif; font-size: 18px; font-weight: 600; color: #2a2a2a; }
+        .header-eng { font-size: 8px; font-weight: 300; color: #999; letter-spacing: 2.5px; text-transform: uppercase; }
+        h1 { font-size: 22px; font-weight: 300; color: #2a2a2a; letter-spacing: 1px; margin-bottom: 8px; }
+        .subtitle { font-size: 12px; font-weight: 300; color: #999; margin-bottom: 24px; }
+        .checklist { list-style: none; }
+        .checklist li {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 13px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .checkbox {
+            width: 20px;
+            height: 20px;
+            border: 1.5px solid #ccc;
+            border-radius: 3px;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        .item h3 { font-size: 14px; font-weight: 400; color: #2a2a2a; margin-bottom: 2px; }
+        .item p { font-size: 11.5px; font-weight: 300; color: #888; line-height: 1.5; }
+        .time-box {
+            margin-top: 28px;
+            padding: 20px;
+            border: 1px solid #e8e8e8;
+            text-align: center;
+        }
+        .time-label { font-size: 9px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #999; margin-bottom: 6px; }
+        .time-value { font-size: 28px; font-weight: 300; color: #2a2a2a; }
+        .footer-note { margin-top: 24px; text-align: center; font-size: 12px; font-weight: 300; color: #999; line-height: 1.8; }
+        @media print { body { background: #fff; } .page { margin: 0; } }
+        @media screen { body { background: #f0f0f0; padding: 24px; } .page { box-shadow: 0 1px 6px rgba(0,0,0,0.08); } }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <span class="header-mark">अ</span>
+            <div class="header-div"></div>
+            <div class="header-text">
+                <span class="header-deva">अमलायम्</span>
+                <span class="header-eng">Amalaayam</span>
+            </div>
+        </div>
+
+        <h1>Check-out Checklist</h1>
+        <p class="subtitle">Before you leave, please take a moment to go through the following.</p>
+
+        <ul class="checklist">
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Return all keys and remotes</h3>
+                    <p>Gate remote, door keys, AC remotes, TV remotes — hand to the caretaker or leave at the designated spot.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Switch off all ACs and fans</h3>
+                    <p>Please check every room including the outhouse.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Turn off lights and geysers</h3>
+                    <p>All bathrooms, bedrooms, patios, and the outdoor kitchen.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Close and lock all windows and doors</h3>
+                    <p>Including the outhouse, patio doors, and garden-facing windows.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Check for personal belongings</h3>
+                    <p>Under beds, in wardrobes, bathrooms, poolside, and the outdoor kitchen area.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Dispose of waste properly</h3>
+                    <p>Place all rubbish in the designated bins. Segregate wet and dry waste.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Leave used towels in the bathrooms</h3>
+                    <p>No need to fold — just leave them on the bathroom floor or in the tub.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Empty the refrigerator</h3>
+                    <p>Remove all personal food items. Dispose of perishables.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Report any damage or issues</h3>
+                    <p>Let the property manager know if anything was broken, stained, or malfunctioned during your stay.</p>
+                </div>
+            </li>
+            <li>
+                <div class="checkbox"></div>
+                <div class="item">
+                    <h3>Leave the property in a reasonable condition</h3>
+                    <p>A quick tidy-up is appreciated. No deep cleaning needed — just the basics.</p>
+                </div>
+            </li>
+        </ul>
+
+        <div class="time-box">
+            <div class="time-label">Check-out Time</div>
+            <div class="time-value">11:00 AM</div>
+        </div>
+
+        <p class="footer-note">Thank you for staying at Amalaayam. We'd love to host you again.<br>If you enjoyed your stay, a review means the world to us.</p>
+    </div>
+</body>
+</html>

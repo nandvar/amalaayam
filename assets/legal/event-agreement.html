@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event and Party Agreement — Amalaayam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        /* Content flows across as many A4 pages as it needs. Pages 2+ get a
+           running header; every page gets a footer with page numbers. */
+        @page {
+            size: A4;
+            margin: 24mm 44px 20mm;
+
+            @top-left {
+                content: "अमलायम्";
+                font-family: 'Noto Sans Devanagari', serif;
+                font-size: 13px;
+                font-weight: 600;
+                color: #2a2a2a;
+                vertical-align: bottom;
+                padding-bottom: 8px;
+            }
+            @top-right {
+                content: "Event and Party Agreement";
+                font-family: 'Inter', sans-serif;
+                font-size: 8px;
+                font-weight: 300;
+                letter-spacing: 1.5px;
+                text-transform: uppercase;
+                color: #999;
+                vertical-align: bottom;
+                padding-bottom: 10px;
+            }
+            @bottom-left {
+                content: "Event and Party Agreement · Confidential";
+                font-family: 'Inter', sans-serif;
+                font-size: 8px;
+                font-weight: 300;
+                color: #bbb;
+                letter-spacing: 0.5px;
+            }
+            @bottom-right {
+                content: "Page " counter(page) " of " counter(pages);
+                font-family: 'Inter', sans-serif;
+                font-size: 8px;
+                font-weight: 300;
+                color: #bbb;
+            }
+        }
+
+        @page :first {
+            margin-top: 12mm;
+            @top-left { content: none; }
+            @top-right { content: none; }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: #4a4a4a;
+            background: #fff;
+            -webkit-font-smoothing: antialiased;
+            font-size: 10.5pt;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+
+        /* --- Letterhead (first page) --- */
+        .header {
+            padding: 20px 0 24px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .header-mark {
+            font-family: 'Noto Sans Devanagari', serif;
+            font-size: 42px;
+            font-weight: 600;
+            color: #2a2a2a;
+            line-height: 1;
+        }
+
+        .header-divider {
+            width: 1px;
+            height: 38px;
+            background: #e8e8e8;
+        }
+
+        .header-text {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        .header-devanagari {
+            font-family: 'Noto Sans Devanagari', serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: #2a2a2a;
+            line-height: 1.2;
+        }
+
+        .header-english {
+            font-size: 9px;
+            font-weight: 300;
+            color: #999;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .header-right {
+            text-align: right;
+            font-size: 9px;
+            font-weight: 300;
+            color: #888;
+            line-height: 1.8;
+        }
+
+        .header-right a {
+            color: #888;
+            text-decoration: none;
+        }
+
+        .accent-stripe {
+            height: 2px;
+            background: linear-gradient(to right, #2a2a2a 0%, #2a2a2a 30%, transparent 100%);
+            margin-bottom: 36px;
+        }
+
+        /* --- Document Body --- */
+        .doc-title {
+            text-align: center;
+            font-size: 16px;
+            font-weight: 500;
+            color: #2a2a2a;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .doc-subtitle {
+            text-align: center;
+            font-size: 11px;
+            font-weight: 300;
+            color: #888;
+            letter-spacing: 1px;
+            margin-bottom: 32px;
+        }
+
+        .preamble {
+            margin-bottom: 24px;
+            text-align: justify;
+        }
+
+        h2 {
+            font-size: 12px;
+            font-weight: 500;
+            color: #2a2a2a;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin: 28px 0 10px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #f0f0f0;
+            break-after: avoid;
+        }
+
+        p {
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        .clause {
+            margin-bottom: 6px;
+            padding-left: 20px;
+            text-indent: -20px;
+            break-inside: avoid;
+        }
+
+        .clause-num {
+            font-weight: 500;
+            color: #2a2a2a;
+            margin-right: 6px;
+        }
+
+        .sub-clause {
+            margin-bottom: 4px;
+            padding-left: 40px;
+            text-indent: -16px;
+            break-inside: avoid;
+        }
+
+        .sub-clause-marker {
+            font-weight: 400;
+            color: #888;
+            margin-right: 4px;
+        }
+
+        .placeholder {
+            color: #c44;
+            font-weight: 400;
+            background: #fff5f5;
+            padding: 0 3px;
+            border-radius: 2px;
+        }
+
+        table.details {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 10pt;
+        }
+
+        table.details tr {
+            break-inside: avoid;
+        }
+
+        table.details td {
+            padding: 6px 10px;
+            vertical-align: top;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        table.details td:first-child {
+            width: 180px;
+            font-weight: 400;
+            color: #2a2a2a;
+        }
+
+        .notice {
+            margin: 16px 0;
+            padding: 14px 18px;
+            border: 1px solid #e8e8e8;
+            background: #fafafa;
+            break-inside: avoid;
+        }
+
+        .notice p {
+            margin: 0;
+            font-size: 9.5pt;
+        }
+
+        .signatures {
+            break-inside: avoid;
+        }
+
+        .sig-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 48px;
+        }
+
+        .sig-party h4,
+        .witness-block h4 {
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #888;
+        }
+
+        .sig-party h4 {
+            margin-bottom: 48px;
+        }
+
+        .sig-line {
+            border-top: 1px solid #ccc;
+            padding-top: 6px;
+            margin-bottom: 12px;
+        }
+
+        .sig-label {
+            font-size: 9px;
+            font-weight: 300;
+            color: #999;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .sig-value {
+            font-size: 10px;
+            color: #4a4a4a;
+        }
+
+        .witness-block {
+            margin-top: 40px;
+        }
+
+        .witness-block h4 {
+            margin-bottom: 24px;
+        }
+
+        .witness-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .witness-entry .sig-line {
+            margin-top: 32px;
+        }
+
+        @media screen {
+            body { background: #f0f0f0; padding: 24px; }
+            .sheet {
+                width: 210mm;
+                margin: 0 auto;
+                padding: 12mm 44px 20mm;
+                background: #fff;
+                box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="sheet">
+
+    <div class="header">
+        <div class="header-left">
+            <span class="header-mark">अ</span>
+            <div class="header-divider"></div>
+            <div class="header-text">
+                <span class="header-devanagari">अमलायम्</span>
+                <span class="header-english">Amalaayam</span>
+            </div>
+        </div>
+        <div class="header-right">
+            B-3, Cloud Nine Cottages<br>
+            Jail Road, Dhumaspur, Badshahpur<br>
+            Gurgaon, Haryana 122101, India<br>
+            <a href="https://amalaayam.com">amalaayam.com</a> &middot; <span class="placeholder">[PHONE]</span>
+        </div>
+    </div>
+    <div class="accent-stripe"></div>
+
+    <div class="doc-title">Event and Party Agreement</div>
+    <div class="doc-subtitle">License for Private Gatherings and Functions</div>
+
+    <p class="preamble">
+        This <strong>Event and Party Agreement</strong> ("Agreement") is executed on
+        <span class="placeholder">[DATE]</span> at Gurgaon, Haryana, India, between the parties described below.
+        It grants the Host a license under Section 52 of the Indian Easements Act, 1882 to use the property for the
+        private event described below, and does not create any tenancy, lease, or interest in the property in favour
+        of the Host. This Agreement is required for any gathering at the property exceeding 18 persons, and must be
+        signed before such a gathering is organised.
+    </p>
+
+    <h2>1. Parties</h2>
+    <table class="details">
+        <tr>
+            <td>Licensor (Owner)</td>
+            <td><span class="placeholder">[OWNER FULL NAME]</span>, S/o / D/o / W/o <span class="placeholder">[PARENT/SPOUSE NAME]</span>, residing at <span class="placeholder">[OWNER ADDRESS]</span></td>
+        </tr>
+        <tr>
+            <td>Aadhaar / PAN</td>
+            <td><span class="placeholder">[OWNER ID NUMBER]</span></td>
+        </tr>
+        <tr>
+            <td>Licensee (Host)</td>
+            <td><span class="placeholder">[HOST FULL NAME]</span>, S/o / D/o / W/o <span class="placeholder">[PARENT/SPOUSE NAME]</span>, residing at <span class="placeholder">[HOST PERMANENT ADDRESS]</span></td>
+        </tr>
+        <tr>
+            <td>Aadhaar / Passport</td>
+            <td><span class="placeholder">[HOST ID NUMBER]</span></td>
+        </tr>
+        <tr>
+            <td>Host's Phone</td>
+            <td><span class="placeholder">[HOST PHONE]</span></td>
+        </tr>
+    </table>
+    <p>Hereinafter the Licensor is referred to as the <strong>"Owner"</strong> and the Licensee as the <strong>"Host."</strong> All persons attending the event at the Host's invitation are referred to as <strong>"Invitees,"</strong> and all caterers, decorators, DJs, and other service providers engaged by the Host as <strong>"Vendors."</strong></p>
+
+    <h2>2. Property</h2>
+    <table class="details">
+        <tr>
+            <td>Property Name</td>
+            <td>Amalaayam (अमलायम्)</td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td>B-3, Cloud Nine Cottages, Jail Road, Dhumaspur, Badshahpur, Gurgaon, Haryana 122101</td>
+        </tr>
+        <tr>
+            <td>Areas Licensed for the Event</td>
+            <td><span class="placeholder">[e.g. Lawn, patios, pool deck, indoor living areas]</span></td>
+        </tr>
+    </table>
+    <p class="clause"><span class="clause-num">2.1</span> Areas not listed above, including the bedrooms (unless booked for an overnight stay), are not part of this license and shall not be used by Invitees or Vendors.</p>
+
+    <h2>3. Event Details</h2>
+    <table class="details">
+        <tr>
+            <td>Nature of Event</td>
+            <td><span class="placeholder">[Birthday / Anniversary / Family function / Other — describe]</span></td>
+        </tr>
+        <tr>
+            <td>Event Date</td>
+            <td><span class="placeholder">[DATE]</span></td>
+        </tr>
+        <tr>
+            <td>Event Timings</td>
+            <td>From <span class="placeholder">[TIME]</span> to <span class="placeholder">[TIME]</span>, by which time all Invitees (other than overnight guests) and Vendors shall leave the property</td>
+        </tr>
+        <tr>
+            <td>Expected Number of Invitees</td>
+            <td><span class="placeholder">[NUMBER]</span> (maximum <span class="placeholder">[NUMBER]</span> at any time)</td>
+        </tr>
+        <tr>
+            <td>Overnight Stay</td>
+            <td><span class="placeholder">[None / As per Leave and License Agreement dated [DATE]]</span>, limited to a maximum of 18 persons (including children)</td>
+        </tr>
+    </table>
+
+    <h2>4. Event Fee and Deposit</h2>
+    <table class="details">
+        <tr>
+            <td>Event Fee</td>
+            <td>INR <span class="placeholder">[AMOUNT]</span> /- (<span class="placeholder">[AMOUNT IN WORDS]</span>)</td>
+        </tr>
+        <tr>
+            <td>Event Security Deposit</td>
+            <td>INR <span class="placeholder">[AMOUNT]</span> /- (<span class="placeholder">[AMOUNT IN WORDS]</span>)</td>
+        </tr>
+        <tr>
+            <td>Payment Due</td>
+            <td>Event fee and deposit in full at the time of booking</td>
+        </tr>
+        <tr>
+            <td>Payment Method</td>
+            <td>All modes accepted: UPI, bank transfer, cash, or through the booking platform (e.g. Airbnb)</td>
+        </tr>
+        <tr>
+            <td>Deposit Refund</td>
+            <td>Within 7 days of the event, subject to deductions (if any)</td>
+        </tr>
+    </table>
+    <p class="clause"><span class="clause-num">4.1</span> The event fee is in addition to the license fee and security deposit payable under any Leave and License Agreement for an overnight stay.</p>
+    <p class="clause"><span class="clause-num">4.2</span> The event security deposit may be applied toward damage to property, missing inventory, excess cleaning, overtime charges, and any fine or penalty imposed on the Owner as a result of the event. If these exceed the deposit, the Host shall pay the difference within 7 days of receiving a written estimate from the Owner.</p>
+    <p class="clause"><span class="clause-num">4.3</span> If the event continues beyond the agreed end time, an overtime charge of INR <span class="placeholder">[AMOUNT]</span> /- per hour or part thereof shall apply.</p>
+
+    <h2>5. Invitees, Security, and Parking</h2>
+    <p class="clause"><span class="clause-num">5.1</span> The Host shall share a list of Invitees (with vehicle numbers, where applicable) at least 48 hours before the event. Security staff may refuse entry to any person not on the list.</p>
+    <p class="clause"><span class="clause-num">5.2</span> Overnight stay is limited to 18 persons (including children), and every overnight guest shall provide valid government-issued photo ID, as set out in the Leave and License Agreement.</p>
+    <p class="clause"><span class="clause-num">5.3</span> Up to 4 vehicles may be parked within the property premises. All other vehicles shall be parked lawfully outside, without obstructing neighbours, gates, or the colony road. The Host shall be responsible for any complaint or fine arising from Invitees' parking.</p>
+    <p class="clause"><span class="clause-num">5.4</span> The Host, or a responsible adult nominated by the Host in writing, shall be present throughout the event and shall be responsible for the conduct of all Invitees and Vendors.</p>
+
+    <h2>6. Music and Noise</h2>
+    <p class="clause"><span class="clause-num">6.1</span> In accordance with the Noise Pollution (Regulation and Control) Rules, 2000, loudspeakers, DJs, and amplified music shall not be used outdoors between 10:00 PM and 6:00 AM. After 10:00 PM, music may be played only indoors, at a volume not audible beyond the property boundary.</p>
+    <p class="clause"><span class="clause-num">6.2</span> The Host shall obtain any permission required by law for the use of loudspeakers or public address systems.</p>
+    <p class="clause"><span class="clause-num">6.3</span> If the police or any authority intervenes in response to a complaint, the Host shall bear any fine or penalty imposed, and the Owner may end the event immediately without refund.</p>
+
+    <h2>7. Alcohol</h2>
+    <p class="clause"><span class="clause-num">7.1</span> Liquor may be served at the event only in accordance with the Haryana Excise Act, 1914 and the Haryana Excise Policy in force, and subject to this clause.</p>
+    <p class="clause"><span class="clause-num">7.2</span> <strong>L-12A licence:</strong> Where liquor is to be served at the event, the Host shall obtain a temporary licence in Form L-12A in the Host's own name. It is issued online by the Deputy Excise and Taxation Commissioner (Excise), Gurugram, and must be applied for at least three working days before the event. The Host shall provide a copy of the licence to the Owner at least 24 hours before the event. Without a valid L-12A licence, no liquor shall be served, and the Owner may refuse or stop the event.</p>
+    <p class="clause"><span class="clause-num">7.3</span> All liquor shall be duty-paid and procured from licensed vends in Haryana as permitted under the L-12A licence. No liquor shall be served after the licence expires (an L-12A licence is valid for 24 hours, or until 2:00 AM of the following day, whichever is earlier).</p>
+    <p class="clause"><span class="clause-num">7.4</span> Liquor shall not be served to or consumed by any person below 21 years of age, the legal drinking age in Haryana.</p>
+    <p class="clause"><span class="clause-num">7.5</span> The event shall be private and non-commercial. The sale of liquor in any form, including paid bars, tickets, or entry and cover charges, is strictly prohibited. The Owner and the Owner's staff do not sell, supply, or serve liquor.</p>
+    <p class="clause"><span class="clause-num">7.6</span> No glassware or alcohol is permitted in the pool or jacuzzi, and no person under the influence of alcohol shall use them.</p>
+    <p class="clause"><span class="clause-num">7.7</span> The Host shall be solely responsible for any fine, penalty, or liability arising from the service or consumption of liquor at the event, and shall indemnify the Owner against the same.</p>
+
+    <h2>8. Prohibited Items, Substances, and Activities</h2>
+    <p class="clause"><span class="clause-num">8.1</span> The following are strictly prohibited on the premises, whether brought by the Host, any Invitee, or any Vendor:</p>
+    <p class="sub-clause"><span class="sub-clause-marker">a)</span> Firearms, ammunition, explosives, or any other weapon, whether licensed or not, including celebratory firing;</p>
+    <p class="sub-clause"><span class="sub-clause-marker">b)</span> Narcotic drugs, psychotropic substances, or any other banned or illegal substance within the meaning of the Narcotic Drugs and Psychotropic Substances Act, 1985;</p>
+    <p class="sub-clause"><span class="sub-clause-marker">c)</span> Fireworks, firecrackers, sky lanterns, and open flames, other than a bonfire or barbecue arranged by the Owner's staff under Clause 9.2;</p>
+    <p class="sub-clause"><span class="sub-clause-marker">d)</span> Smoking indoors. Smoking is permitted only in designated outdoor areas;</p>
+    <p class="sub-clause"><span class="sub-clause-marker">e)</span> Commercial, ticketed, or promotional events, and film or photo shoots for commercial purposes, unless agreed in writing by the Owner.</p>
+    <p class="clause"><span class="clause-num">8.2</span> Any breach of Clause 8.1(a) or 8.1(b) shall result in immediate termination of the event and of any overnight stay, without refund, and all security deposits shall be forfeited. The Owner may inform the police, and the Host shall be solely liable for any legal consequences.</p>
+
+    <h2>9. Pool, Fire, and Safety</h2>
+    <p class="clause"><span class="clause-num">9.1</span> No lifeguard is on duty. The pool and jacuzzi are used at the Host's and Invitees' own risk, children must be supervised by an adult at all times, and the Owner may close the pool area during the event or after dark.</p>
+    <p class="clause"><span class="clause-num">9.2</span> Use of the fireplace, outdoor heating, bonfire, or barbecue requires a prior request and shall be provided at an additional charge. All such arrangements shall be handled by the Owner's appointed staff.</p>
+    <p class="clause"><span class="clause-num">9.3</span> No external gas cylinders, generators, or open-flame cooking equipment may be brought onto the premises without the Owner's prior written consent.</p>
+
+    <h2>10. Vendors and Decorations</h2>
+    <p class="clause"><span class="clause-num">10.1</span> The Host shall share the names and contact details of all Vendors at least 48 hours before the event, and shall ensure that every Vendor complies with this Agreement. The Host is responsible for any damage or breach caused by a Vendor.</p>
+    <p class="clause"><span class="clause-num">10.2</span> Setup and teardown shall take place within the agreed event timings, unless otherwise agreed in writing.</p>
+    <p class="clause"><span class="clause-num">10.3</span> No nails, screws, adhesive tape, or similar fixings may be used on walls, ceilings, furniture, or trees. Confetti, glitter, and similar materials are not permitted in the pool area or on the lawn. All decorations shall be removed by the end of the event.</p>
+
+    <h2>11. Damage, Cleaning, and Liability</h2>
+    <p class="clause"><span class="clause-num">11.1</span> The Host shall be liable for any damage, breakage, or loss caused by the Host, any Invitee, or any Vendor, at the current market value of repair or replacement.</p>
+    <p class="clause"><span class="clause-num">11.2</span> Cleaning required beyond normal standards after the event may be charged against the event security deposit.</p>
+    <p class="clause"><span class="clause-num">11.3</span> The Owner shall not be liable for any personal injury, illness, death, loss, or damage to the Host, any Invitee, any Vendor, or their belongings, except where caused by the Owner's proven negligence.</p>
+    <p class="clause"><span class="clause-num">11.4</span> The Host shall indemnify the Owner against any claims, losses, fines, penalties, or liabilities arising from the event, the acts or omissions of the Host, any Invitee, or any Vendor, or any breach of this Agreement.</p>
+
+    <h2>12. Owner's Rights</h2>
+    <p class="clause"><span class="clause-num">12.1</span> The Owner, the Owner's representative, or the Owner's staff may be present on the premises throughout the event.</p>
+    <p class="clause"><span class="clause-num">12.2</span> The Owner may stop the event immediately if there is a breach of this Agreement, a risk to safety or property, or a direction from the police or any authority.</p>
+
+    <h2>13. Cancellation</h2>
+    <p class="clause"><span class="clause-num">13.1</span> <strong>By the Host:</strong></p>
+    <p class="sub-clause"><span class="sub-clause-marker">a)</span> Cancellation 15 or more days before the event: full refund of the event fee.</p>
+    <p class="sub-clause"><span class="sub-clause-marker">b)</span> Cancellation 7–14 days before the event: 50% refund of the event fee.</p>
+    <p class="sub-clause"><span class="sub-clause-marker">c)</span> Cancellation less than 7 days before the event: no refund.</p>
+    <p class="clause"><span class="clause-num">13.2</span> <strong>By the Owner:</strong> In the unlikely event the Owner must cancel, the Host shall receive a full refund of all amounts paid. The Owner shall make best efforts to provide at least 7 days' notice.</p>
+    <p class="clause"><span class="clause-num">13.3</span> The event security deposit shall be refunded in full on any cancellation.</p>
+
+    <h2>14. Termination</h2>
+    <p class="clause"><span class="clause-num">14.1</span> In case of a breach of any of the terms and conditions of this Agreement, the Owner may terminate this Agreement with immediate effect. The Host shall ensure that all Invitees and Vendors leave the property. No refund of the event fee shall be payable, and the event security deposit shall be forfeited.</p>
+
+    <h2>15. Relationship to the Leave and License Agreement</h2>
+    <p class="clause"><span class="clause-num">15.1</span> Where the event takes place during an overnight stay, this Agreement supplements the Leave and License Agreement for that stay. In case of conflict on any matter relating to the event, this Agreement shall prevail.</p>
+
+    <h2>16. General Provisions</h2>
+    <p class="clause"><span class="clause-num">16.1</span> <strong>Stamp Duty and Registration:</strong> This Agreement is for a single short-term event and is not required to be registered under the Registration Act, 1908. No stamp duty is charged to the Host.</p>
+    <p class="clause"><span class="clause-num">16.2</span> <strong>Dispute Resolution:</strong> Any dispute arising out of this Agreement shall first be resolved through good-faith negotiation. If unresolved within 30 days, it shall be referred to a sole arbitrator appointed mutually under the Arbitration and Conciliation Act, 1996, with the seat in Gurgaon, Haryana. The courts at Gurgaon, Haryana shall have exclusive jurisdiction.</p>
+    <p class="clause"><span class="clause-num">16.3</span> <strong>Governing Law:</strong> This Agreement shall be governed by the laws of India and the State of Haryana.</p>
+    <p class="clause"><span class="clause-num">16.4</span> <strong>Entire Agreement and Amendments:</strong> This Agreement, read with any Leave and License Agreement under Clause 15, constitutes the entire understanding between the parties regarding the event. Any modification must be in writing and signed by both parties.</p>
+    <p class="clause"><span class="clause-num">16.5</span> <strong>Severability:</strong> If any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall continue in full force.</p>
+    <p class="clause"><span class="clause-num">16.6</span> <strong>Force Majeure:</strong> Neither party shall be liable for failure to perform obligations due to events beyond their reasonable control, including natural disasters, pandemics, government orders, or civil unrest.</p>
+    <p class="clause"><span class="clause-num">16.7</span> <strong>Notices:</strong> All notices under this Agreement shall be in writing and may be delivered by hand, courier, email, or WhatsApp to the contact details provided by each party.</p>
+
+    <div class="signatures">
+        <p style="margin-top: 28px;">
+            <strong>IN WITNESS WHEREOF,</strong> the parties have read, understood, and agreed to the terms and conditions set forth herein, and have signed this Agreement on the date first written above.
+        </p>
+
+        <div class="sig-block">
+            <div class="sig-party">
+                <h4>Licensor (Owner)</h4>
+                <div class="sig-line">
+                    <span class="sig-label">Signature</span>
+                </div>
+                <div class="sig-line">
+                    <span class="sig-label">Name</span>
+                    <span class="sig-value"><span class="placeholder">[OWNER FULL NAME]</span></span>
+                </div>
+                <div class="sig-line">
+                    <span class="sig-label">Date</span>
+                    <span class="sig-value"><span class="placeholder">[DATE]</span></span>
+                </div>
+            </div>
+            <div class="sig-party">
+                <h4>Licensee (Host)</h4>
+                <div class="sig-line">
+                    <span class="sig-label">Signature</span>
+                </div>
+                <div class="sig-line">
+                    <span class="sig-label">Name</span>
+                    <span class="sig-value"><span class="placeholder">[HOST FULL NAME]</span></span>
+                </div>
+                <div class="sig-line">
+                    <span class="sig-label">Date</span>
+                    <span class="sig-value"><span class="placeholder">[DATE]</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="witness-block">
+            <h4>Witnesses</h4>
+            <div class="witness-row">
+                <div class="witness-entry">
+                    <div class="sig-line">
+                        <span class="sig-label">Signature</span>
+                    </div>
+                    <div class="sig-line">
+                        <span class="sig-label">Name</span>
+                        <span class="sig-value"><span class="placeholder">[WITNESS 1 NAME]</span></span>
+                    </div>
+                    <div class="sig-line">
+                        <span class="sig-label">Address</span>
+                        <span class="sig-value"><span class="placeholder">[ADDRESS]</span></span>
+                    </div>
+                </div>
+                <div class="witness-entry">
+                    <div class="sig-line">
+                        <span class="sig-label">Signature</span>
+                    </div>
+                    <div class="sig-line">
+                        <span class="sig-label">Name</span>
+                        <span class="sig-value"><span class="placeholder">[WITNESS 2 NAME]</span></span>
+                    </div>
+                    <div class="sig-line">
+                        <span class="sig-label">Address</span>
+                        <span class="sig-value"><span class="placeholder">[ADDRESS]</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

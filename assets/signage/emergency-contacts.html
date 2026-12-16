@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emergency Contacts — Amalaayam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@600&display=swap" rel="stylesheet">
+    <style>
+        @page { size: A5; margin: 0; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: #4a4a4a; background: #fff; -webkit-font-smoothing: antialiased; }
+        .sign {
+            width: 148mm;
+            min-height: 210mm;
+            margin: 0 auto;
+            padding: 32px;
+            position: relative;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        .brand-mark { font-family: 'Noto Sans Devanagari', serif; font-size: 20px; font-weight: 600; color: #2a2a2a; }
+        .brand-div { width: 1px; height: 18px; background: #e8e8e8; }
+        .brand-eng { font-size: 7px; font-weight: 300; color: #999; letter-spacing: 2px; text-transform: uppercase; }
+        h1 { font-size: 18px; font-weight: 400; color: #2a2a2a; margin-bottom: 16px; }
+        .section-label {
+            font-size: 8px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase;
+            color: #999; margin: 16px 0 6px; padding-bottom: 4px; border-bottom: 1px solid #f0f0f0;
+        }
+        .section-label.first { margin-top: 0; }
+        .contact {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .contact-name { font-size: 13px; font-weight: 400; color: #2a2a2a; }
+        .contact-number { font-size: 14px; font-weight: 500; color: #2a2a2a; letter-spacing: 0.5px; }
+        .contact-sub { font-size: 10px; font-weight: 300; color: #999; }
+        .note {
+            margin-top: 16px;
+            padding: 12px;
+            background: #fafafa;
+            border: 1px solid #f0f0f0;
+            font-size: 11px;
+            font-weight: 300;
+            color: #888;
+            line-height: 1.6;
+            text-align: center;
+        }
+        @media print { body { background: #fff; } }
+        @media screen { body { background: #f0f0f0; padding: 24px; } .sign { box-shadow: 0 1px 6px rgba(0,0,0,0.08); background: #fff; } }
+    </style>
+</head>
+<body>
+    <div class="sign">
+        <div class="brand">
+            <span class="brand-mark">अ</span>
+            <div class="brand-div"></div>
+            <span class="brand-eng">Amalaayam</span>
+        </div>
+
+        <h1>Emergency Contacts</h1>
+
+        <div class="section-label first">Property</div>
+        <div class="contact">
+            <div>
+                <div class="contact-name">Property Manager</div>
+                <div class="contact-sub">[NAME]</div>
+            </div>
+            <div class="contact-number">[PHONE]</div>
+        </div>
+        <div class="contact">
+            <div>
+                <div class="contact-name">Owner</div>
+                <div class="contact-sub">[NAME]</div>
+            </div>
+            <div class="contact-number">[PHONE]</div>
+        </div>
+        <div class="contact">
+            <div>
+                <div class="contact-name">Caretaker / On-site</div>
+                <div class="contact-sub">[NAME]</div>
+            </div>
+            <div class="contact-number">[PHONE]</div>
+        </div>
+
+        <div class="section-label">Emergency Services</div>
+        <div class="contact">
+            <div class="contact-name">Police</div>
+            <div class="contact-number">100</div>
+        </div>
+        <div class="contact">
+            <div class="contact-name">Ambulance</div>
+            <div class="contact-number">108</div>
+        </div>
+        <div class="contact">
+            <div class="contact-name">Fire</div>
+            <div class="contact-number">101</div>
+        </div>
+        <div class="contact">
+            <div class="contact-name">Women Helpline</div>
+            <div class="contact-number">1091</div>
+        </div>
+        <div class="contact">
+            <div class="contact-name">Disaster Management</div>
+            <div class="contact-number">1078</div>
+        </div>
+
+        <div class="section-label">Nearby Hospitals</div>
+        <div class="contact">
+            <div>
+                <div class="contact-name">Medanta — The Medicity</div>
+                <div class="contact-sub">Sector 38, Gurgaon (~20 min)</div>
+            </div>
+            <div class="contact-number">0124-4141414</div>
+        </div>
+        <div class="contact">
+            <div>
+                <div class="contact-name">Artemis Hospital</div>
+                <div class="contact-sub">Sector 51, Gurgaon (~25 min)</div>
+            </div>
+            <div class="contact-number">0124-6767999</div>
+        </div>
+
+        <div class="section-label">Local Police</div>
+        <div class="contact">
+            <div>
+                <div class="contact-name">Badshahpur Police Station</div>
+                <div class="contact-sub">Badshahpur, Gurgaon</div>
+            </div>
+            <div class="contact-number">0124-2303100</div>
+        </div>
+
+        <div class="note">
+            Property Address: B-3, Cloud Nine Cottages, Jail Road,<br>
+            Dhumaspur, Badshahpur, Gurgaon 122101
+        </div>
+    </div>
+</body>
+</html>
